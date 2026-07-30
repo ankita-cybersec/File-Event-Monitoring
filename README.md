@@ -7,3 +7,26 @@ This is a python based File event monitoring project which monitors activities a
 It uses 'watchdog' library to detect file system events in real time and generates detailed logs containing information such as timestamps, file name, file location, file extension, and file size.
 
 And is currently being extended into a basic File Integrity Monitoring (FIM) solution by integrating SHA-256 hashing to verify file integrity.
+
+
+Features
+
+Current Features
+
+- Monitor a selected directory for file system events.
+- Detect file creation, modification, and deletion.
+- Generate detailed logs with timestamps.
+- Record file information including:
+  - File name
+  - File location
+  - File extension
+  - File size
+- Generate SHA-256 hashes for monitored files to support file integrity verification.
+
+Planned Features
+
+- Store file hashes in a JSON database.
+- Compare previous and current hashes for integrity verification.
+- Detect file rename and move events.
+- Generate summary reports.
+- Improve log formatting and error handling.
